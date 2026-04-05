@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ideal City SDG Visualizer</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2.2.0/dist/chartjs-plugin-datalabels.min.js"></script>
+    <script src="https://unpkg.com/papaparse@5.4.1/papaparse.min.js"></script>
+    <script src="https://unpkg.com/india-map-js@1.0.0/dist/india-map.min.js"></script>
+</head>
+<body>
+    <h1>Ideal City SDG Visualizer</h1>
+    <div id="main-container">
+                <div id="map-container">
+                        <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+                        <link rel="stylesheet" href="leaflet-map.css" />
+                        <div id="india-map-leaflet"></div>
+                        <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+                </div>
+        <div id="inputs-container">
+            <form id="sdg-form">
+                <h2>Select SDGs to Combine (min 2)</h2>
+                <div id="sdg-inputs">
+                    <!-- SDG checkboxes will be injected here -->
+                </div>
+                <button type="submit" id="check-btn">Check</button>
+            </form>
+            <div id="states-result"></div>
+            <button id="create-ideal-city-btn" style="display:none;">Create an Ideal City</button>
+        </div>
+    </div>
+    <div id="graphs-section" style="display:none;">
+        <h2>SDG Sustainability Graphs</h2>
+        <canvas id="barChart"></canvas>
+        <canvas id="lineChart"></canvas>
+        <canvas id="pieChart"></canvas>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f7f7;
+    margin: 0;
+    padding: 0;
+}
+#main-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin: 30px 0;
+}
+#map-container {
+    flex: 1 1 350px;
+    min-width: 350px;
+    max-width: 600px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    margin: 10px;
+    padding: 20px;
+}
+#india-map {
+    width: 100%;
+    height: 400px;
+}
+#inputs-container {
+    flex: 1 1 350px;
+    min-width: 350px;
+    max-width: 500px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    margin: 10px;
+    padding: 20px;
+}
+#sdg-inputs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+#sdg-inputs label {
+    width: 120px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+button {
+    background: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-top: 10px;
+}
+button:disabled {
+    background: #aaa;
+    cursor: not-allowed;
+}
+#states-result {
+    margin-top: 20px;
+    font-size: 1.1rem;
+}
+#graphs-section {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    margin: 30px auto;
+    padding: 30px;
+    max-width: 900px;
+}
+canvas {
+    margin: 30px 0;
+    max-width: 100%;
+    background: #f9f9f9;
+    border-radius: 8px;
+}
